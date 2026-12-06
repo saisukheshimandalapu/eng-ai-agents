@@ -1,0 +1,14 @@
+# Model server: OpenRouter, paid model with a credit limit set on the key.
+# The key is read from the environment variable named below; never write it here.
+base_url = "https://openrouter.ai/api/v1"
+model = "openai/gpt-oss-120b"   # from openrouter.ai/models
+context = 32768
+reasoning_effort = "low"   # gpt-oss: less thinking, faster and cheaper answers
+api_key_env = "OPENROUTER_API_KEY"
+
+[lake]
+# Written by `kdb lake init`. Paths are relative to this file. See kdb.toml.example for RustFS.
+catalog = "lake/catalog.ducklake"
+data_path = "lake/data/"
+team = "sm14567"
+iri_base = "https://data.aegean.ai/vla/sm14567/"
